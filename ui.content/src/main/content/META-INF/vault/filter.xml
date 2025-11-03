@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/travelcounselor" mode="merge"/>
+    <filter root="/content/travelcounselor" mode="merge"/>
+    <filter root="/content/dam/travelcounselor" mode="merge">
+        <exclude pattern="/content/dam/travelcounselor(/.*)?"/>
+        <include pattern="/content/dam/travelcounselor/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/travelcounselor/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/travelcounselor" mode="merge"/>
+</workspaceFilter>

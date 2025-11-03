@@ -1,0 +1,33 @@
+.card {
+    max-width: 270px;
+    border: unset !important;
+}
+
+.fs-7 {
+    font-size: 14px;
+}
+
+.text-brand {
+  color: #002b11 !important;
+}
+
+.card-body {
+    padding: 1rem 0 !important;
+}
+
+.subtext-brand {
+    color: #38443a;
+}
+
+.info-card {
+    place-self: center;
+}
+
+.card-badge {
+    background-color: #f7f7f7;
+    border-radius: 4px;
+    width: fit-content;
+    padding: 4px 8px;
+    font-weight: 600;
+    font-size: 12px;
+}

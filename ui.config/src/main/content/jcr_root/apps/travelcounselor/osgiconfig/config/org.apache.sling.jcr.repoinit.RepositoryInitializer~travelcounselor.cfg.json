@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/travelcounselor",
+        "create path (nt:unstructured) /content/dam/travelcounselor/jcr:content",
+        "set properties on /content/dam/travelcounselor/jcr:content\n  set cq:conf{String} to /conf/travelcounselor\n  set jcr:title{String} to \"Travel Counselor\"\nend"
+    ]
+}

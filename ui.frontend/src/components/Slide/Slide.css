@@ -1,0 +1,29 @@
+.slide {
+    display: flex;
+    flex-direction: row;
+}
+
+.slide-image {
+    height: 410px;
+    width: 560px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.text-brand {
+  color: #002b11 !important;
+}
+
+.fw-bolder {
+    font-weight: 900 !important;
+}
+
+.p-6 {
+  padding: 5rem !important;
+}
+
+.divider {
+    border-left: 1px solid #002b11;
+    margin: 0 24px 0 24px;
+    opacity: unset;
+}
